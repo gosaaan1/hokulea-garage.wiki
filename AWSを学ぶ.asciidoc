@@ -1,0 +1,15 @@
+## AWSの学習を続けるヒント
+### 学習リソース
+#### ドキュメント・資料集
+https://docs.aws.amazon.com/ja_jp/[AWSドキュメント], 
+https://aws.amazon.com/jp/whitepapers/?whitepapers-main.sort-by=item.additionalFields.sortDate&whitepapers-main.sort-order=desc&awsf.whitepapers-content-type=*all&awsf.whitepapers-global-methodology=*all&awsf.whitepapers-tech-category=*all&awsf.whitepapers-industries=*all&awsf.whitepapers-business-category=*all[AWSホワイトペーパーとガイド],  https://aws.amazon.com/jp/faqs/[よくある質問], 
+https://aws.amazon.com/jp/solutions/[AWSソリューション実装], https://aws.amazon.com/jp/events/aws-event-resource/hands-on/[AWSクラウドサービス活用資料集]
+
+#### ハンズオン
+https://aws.amazon.com/jp/events/aws-event-resource/hands-on/[AWSハンズオン資料], https://aws.amazon.com/jp/getting-started/hands-on/?getting-started-all.sort-by=item.additionalFields.sortOrder&getting-started-all.sort-order=asc&awsf.getting-started-category=*all&awsf.getting-started-level=*all&awsf.getting-started-content-type=*all[ハンズオンチュートリアル], https://aws.amazon.com/jp/training/[AWS Workshop]
+
+#### ウェビナーイベント
+https://aws.amazon.com/jp/events/?events-japan-cards-feature.sort-by=item.additionalFields.sortDateTime&events-japan-cards-feature.sort-order=asc&events-japan-cards.sort-by=item.additionalFields.sortDateTime&events-japan-cards.sort-order=asc&awsf.event-type=*all&awsf.event-category=*all&events-japan-cards2.sort-by=item.additionalFields.sortDateTime&events-japan-cards2.sort-order=asc[AWSome Day Online Conference / AWS BlackBelt / AWS Builders Online Series / AWS Innovate], https://aws.amazon.com/jp/summits/tokyo/[AWS Summit]
+
+### デジタルトレーニング
+https://explore.skillbuilder.aws/learn[デジタルトレーニング]
