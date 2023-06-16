@@ -40,6 +40,10 @@ Select CI/CD system
         4 - Bitbucket Pipelines
         5 - AWS CodePipeline
 Choice: 3
+----
+
+[,bash]
+----      
 You are using the 2-stage pipeline template.
  _________    _________ 
 |         |  |         |
@@ -132,7 +136,7 @@ Before running sam pipeline init, we recommend first setting up AWS credentials
 in your CI/CD account. Read more about how to do so with your provider in
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-generating-example-ci-cd-others.html.
 ----
-<1> GitHubの https://github.com/gosaaan1/hokulea-garage/settings/secrets/actions[Action secrets and variables]の `AWS_ACCESS_KEY_ID` にセットします。
+<1> GitHubの https://github.com/gosaaan1/hokulea-garage/settings/secrets/actions[Action secrets and variables] の `AWS_ACCESS_KEY_ID` にセットします。
 <2> 1と同様に `AWS_SECRET_ACCESS_KEY` にセットします。
 
 [,bash]
