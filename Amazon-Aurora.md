@@ -1,4 +1,3 @@
-# Amazon Aurora
 
 ## 動画で学ぶ
 
