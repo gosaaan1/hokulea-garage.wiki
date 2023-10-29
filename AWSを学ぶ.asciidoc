@@ -6,7 +6,12 @@ https://aws.amazon.com/jp/whitepapers/?whitepapers-main.sort-by=item.additionalF
 https://aws.amazon.com/jp/solutions/[AWSソリューション実装], https://aws.amazon.com/jp/events/aws-event-resource/hands-on/[AWSクラウドサービス活用資料集]
 
 #### ハンズオン
-https://aws.amazon.com/jp/events/aws-event-resource/hands-on/[AWSハンズオン資料], https://aws.amazon.com/jp/getting-started/hands-on/?getting-started-all.sort-by=item.additionalFields.sortOrder&getting-started-all.sort-order=asc&awsf.getting-started-category=*all&awsf.getting-started-level=*all&awsf.getting-started-content-type=*all[ハンズオンチュートリアル], https://aws.amazon.com/jp/training/[AWS Workshop]
+https://aws.amazon.com/jp/events/aws-event-resource/hands-on/[AWSハンズオン資料]
+, https://aws.amazon.com/jp/getting-started/hands-on/?getting-started-all.sort-by=item.additionalFields.sortOrder&getting-started-all.sort-order=asc&awsf.getting-started-category=*all&awsf.getting-started-level=*all&awsf.getting-started-content-type=*all[ハンズオンチュートリアル]
+, https://aws.amazon.com/jp/training/[AWS Workshop]
+, https://aws-samples.github.io/jp-contents-hub/[AWS 日本語ハンズオン]
+, https://aws.amazon.com/jp/events/aws-event-resource/hands-on/[AWS 初心者向けハンズオン]
+, https://pages.awscloud.com/APAC-Other-GC-Skill-Builder-Subscription-Free-Trial-JP.html[AWS Skill Builder 7 日間無料トライアル]
 
 #### ウェビナーイベント
 https://aws.amazon.com/jp/events/?events-japan-cards-feature.sort-by=item.additionalFields.sortDateTime&events-japan-cards-feature.sort-order=asc&events-japan-cards.sort-by=item.additionalFields.sortDateTime&events-japan-cards.sort-order=asc&awsf.event-type=*all&awsf.event-category=*all&events-japan-cards2.sort-by=item.additionalFields.sortDateTime&events-japan-cards2.sort-order=asc[AWSome Day Online Conference / AWS BlackBelt / AWS Builders Online Series / AWS Innovate], https://aws.amazon.com/jp/summits/tokyo/[AWS Summit]
