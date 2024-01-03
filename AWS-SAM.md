@@ -7,3 +7,5 @@
 
 - [Lambda Web Adapter でウェブアプリを (ほぼ) そのままサーバーレス化する](https://aws.amazon.com/jp/builders-flash/202301/lambda-web-adapter/?awsf.filter-name=*all)
 - [aws-lambda-web-adapter](https://github.com/awslabs/aws-lambda-web-adapter)
+    - [Next.JS 14](https://github.com/awslabs/aws-lambda-web-adapter/tree/main/examples/nextjs)
+        - TypeScriptを使用する場合は`npx create-next-app@latest`しなおす方がよいかも。
