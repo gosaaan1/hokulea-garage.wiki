@@ -1,5 +1,3 @@
-# Python
-
 ## 基本的な構文
 
 ### [A Byte of Python](https://python.swaroopch.com/)
