@@ -1,6 +1,8 @@
-## [モデルの宣言](https://docs.sqlalchemy.org/en/20/orm/quickstart.html#declare-modelsa)
+## 宣言型マッピング と 命令型マッピング
 
-- [宣言型マッピング](https://docs.sqlalchemy.org/en/20/orm/mapping_styles.html#declarative-mapping)： SQLAlchemyで主に使用する手法。
+<!-- [モデルの宣言](https://docs.sqlalchemy.org/en/20/orm/quickstart.html#declare-modelsa) -->
+
+- [宣言型マッピング](https://docs.sqlalchemy.org/en/20/orm/mapping_styles.html#declarative-mapping)： SQLAlchemyで主に使用する書き方。
 
 ```
 from sqlalchemy import Integer, String, ForeignKey
@@ -24,7 +26,7 @@ class User(Base):
     nickname: Mapped[Optional[str]]
 ```
 
-- [命令型マッピング](https://docs.sqlalchemy.org/en/20/orm/mapping_styles.html#imperative-mapping)： 古典的な書き方。宣言型マッピングを使いましょう。
+- [命令型マッピング](https://docs.sqlalchemy.org/en/20/orm/mapping_styles.html#imperative-mapping)： 古典的（クラシック）な書き方。宣言型マッピングを使いましょう。
 
 ```
 from sqlalchemy import Table, Column, Integer, String, ForeignKey
@@ -49,7 +51,28 @@ class User:
 mapper_registry.map_imperatively(User, user_table)
 ```
 
-## [宣言型によるテーブル構成](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html)
+## [SQLAlchemy統合チュートリアル](https://docs.sqlalchemy.org/en/20/tutorial/index.html#unified-tutorial)
+
+<!--
+### [Establishing Connectivity - the Engine](https://docs.sqlalchemy.org/en/20/tutorial/engine.html)： コネクティビティの確立
+### [Working with Transactions and the DBAPI](https://docs.sqlalchemy.org/en/20/tutorial/dbapi_transactions.html)： トランザクションとDBAPIの操作
+-->
+
+### [Working with Database Metadata](https://docs.sqlalchemy.org/en/20/tutorial/metadata.html)： データベース・メタデータの操作
+
+- SQLAlchemy式言語を使い始めるには、データベース全体を表す[オブジェクトを構築する](https://docs.sqlalchemy.org/en/20/tutorial/metadata.html#tutorial-orm-table-metadata)必要があります。
+
+### [Data Manipulation with the ORM](https://docs.sqlalchemy.org/en/20/tutorial/orm_data_manipulation.html)： ORM によるデータ操作
+
+- INSERT, SELECT, UPDATE, DELETE の基本。
+
+### [Working with ORM Related Objects](https://docs.sqlalchemy.org/en/20/tutorial/orm_related_objects.html)
+
+- リレーションとテーブル結合について。
+
+## 生産性を高めるために
+
+<!-- [宣言型によるテーブル構成](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html) -->
 
 ### Python型へのマッピング
 
@@ -74,5 +97,7 @@ class MyClass(Base):
     __tablename__ = "sometable"
     __table_args__ = {"schema": "some_schema"}
 ```
+
+
 
 
