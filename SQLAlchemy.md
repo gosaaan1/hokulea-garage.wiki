@@ -57,24 +57,10 @@ mapper_registry.map_imperatively(User, user_table)
 - [列全体の宣言を Python 型にマッピングする](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#mapping-whole-column-declarations-to-python-types)： 列の属性（NOT NULL制約付きの日時など、列全体の宣言の組み合わせに名前を付けて管理することができる。
 - [タイプマップで Python または pep-586 型を使用する](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#using-python-enum-or-pep-586-literal-types-in-the-type-map)： 独自の列挙型を管理することができる。
 
-### データクラスの機能
+<!-- - [テーブルとメタデータへのアクセス](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#accessing-table-and-metadata) -->
+<!-- - [宣言型テーブルの構成](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#declarative-table-configuration) -->
 
-### [テーブルとメタデータへのアクセス](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#accessing-table-and-metadata)
-
-```
-# access the Table
-user_table = User.__table__
-```
-
-### [宣言型テーブルの構成](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#declarative-table-configuration)
-
-```
-class MyClass(Base):
-    __tablename__ = "sometable"
-    __table_args__ = {"mysql_engine": "InnoDB"}
-```
-
-### [宣言型テーブルを使用した明示的なスキーマ名](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#explicit-schema-name-with-declarative-table)
+- [宣言型テーブルを使用した明示的なスキーマ名](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#explicit-schema-name-with-declarative-table)： モデルを管理するスキーマを指定することができる。
 
 ```
 from sqlalchemy.orm import DeclarativeBase
@@ -88,3 +74,5 @@ class MyClass(Base):
     __tablename__ = "sometable"
     __table_args__ = {"schema": "some_schema"}
 ```
+
+
