@@ -24,7 +24,6 @@ class User(Base):
     nickname: Mapped[Optional[str]]
 ```
 
-
 - [命令型マッピング](https://docs.sqlalchemy.org/en/20/orm/mapping_styles.html#imperative-mapping)： 古典的な書き方。宣言型マッピングを使いましょう。
 
 ```
@@ -52,13 +51,13 @@ mapper_registry.map_imperatively(User, user_table)
 
 ## [宣言型によるテーブル構成](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html)
 
-## Python型へのマッピング
+### Python型へのマッピング
 
 - [複数の型構成を Python 型にマッピングする](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#mapping-multiple-type-configurations-to-python-types)： 文字列の長さや数値の精度に名前を付けて管理することができる。
 - [列全体の宣言を Python 型にマッピングする](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#mapping-whole-column-declarations-to-python-types)： 列の属性（NOT NULL制約付きの日時など、列全体の宣言の組み合わせに名前を付けて管理することができる。
 - [タイプマップで Python または pep-586 型を使用する](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#using-python-enum-or-pep-586-literal-types-in-the-type-map)： 独自の列挙型を管理することができる。
 
-## データクラスの機能
+### データクラスの機能
 
 ### [テーブルとメタデータへのアクセス](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#accessing-table-and-metadata)
 
