@@ -66,9 +66,28 @@ mapper_registry.map_imperatively(User, user_table)
 
 - INSERT, SELECT, UPDATE, DELETE の基本。
 
-### [Working with ORM Related Objects](https://docs.sqlalchemy.org/en/20/tutorial/orm_related_objects.html)
+### [Working with ORM Related Objects](https://docs.sqlalchemy.org/en/20/tutorial/orm_related_objects.html)： ORM 関連オブジェクトの操作
 
 - リレーションとテーブル結合について。
+
+### [Further Reading](https://docs.sqlalchemy.org/en/20/tutorial/further_reading.html)： 参考文献
+
+以下のセクションは、概念について説明する主要なトップレベルのセクションです。
+このチュートリアルでは、各サブシステムのさらに多くの機能について詳しく説明します。
+
+#### Core Essential Reference
+
+- [Working with Engines and Connections](https://docs.sqlalchemy.org/en/20/core/connections.html)
+- [Schema Definition Language](https://docs.sqlalchemy.org/en/20/core/schema.html)
+- [SQL Statements and Expressions API](https://docs.sqlalchemy.org/en/20/core/expression_api.html)
+- [SQL Datatype Objects](https://docs.sqlalchemy.org/en/20/core/types.html)
+
+#### ORM Essential Reference
+
+- [ORM Mapped Class Configuration](https://docs.sqlalchemy.org/en/20/orm/mapper_config.html)
+- [Relationship Configuration](https://docs.sqlalchemy.org/en/20/orm/relationships.html)
+- [Using the Session](https://docs.sqlalchemy.org/en/20/orm/session.html)
+- [ORM Querying Guide](https://docs.sqlalchemy.org/en/20/orm/queryguide/index.html)
 
 ## 生産性を高めるために
 
