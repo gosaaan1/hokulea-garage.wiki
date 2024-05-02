@@ -11,6 +11,16 @@ git config --global alias.sw switch
 git config --global alias.cp cherry-pick
 git config --global alias.cm commit
 git config --global alias.rb 'rebase -i'
+git config --global alias.sl 'stash list'
+git config --global alias.sk 'stash -keep-index'
+git config --global alias.df diff
+git config --global alias.dfc 'diff --cached'
+```
+
+消したいときは
+
+```
+git config --global --unset alias.xxxx
 ```
 
 ## [Git-Reference](https://git-scm.com/docs)
