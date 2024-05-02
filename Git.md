@@ -1,3 +1,15 @@
 ## [Git-Book](https://git-scm.com/book/ja/v2)
 
+### エイリアス
+
+コマンドを短縮できるので便利。
+
+```
+git config --global alias.ls 'log --oneline'
+git config --global alias.br branch
+git config --global alias.sw switch
+git config --global alias.cp cherry-pick
+git config --global alias.cm commit
+```
+
 ## [Git-Reference](https://git-scm.com/docs)
