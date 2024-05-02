@@ -16,6 +16,8 @@ git config --global alias.sk 'stash -keep-index'
 git config --global alias.df diff
 git config --global alias.dfc 'diff --cached'
 git config --global alias.ad add
+git config --global alias.ph push
+git config --global alias.ft fetch
 ```
 
 消したいときは
