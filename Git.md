@@ -10,6 +10,7 @@ git config --global alias.br branch
 git config --global alias.sw switch
 git config --global alias.cp cherry-pick
 git config --global alias.cm commit
+git config --global alias.rb 'rebase -i'
 ```
 
 ## [Git-Reference](https://git-scm.com/docs)
