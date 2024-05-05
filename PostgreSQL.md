@@ -6,5 +6,22 @@
     - スキーマは、オブジェクトの分離と名前の間隔に関する ANSI 標準です。
     - 1 つのサーバー (PostgreSQL クラスター) 内で 1 つのデータベースのみを管理します。
 
+### 補足
+
+- Cloud SQL (Google Cloud)のリファレンスでは特に「スキーマ」について触れられていない。アプリケーションごとに「データベース」を作るのが推奨されている使い方なのかもしれない。
+
 ## [Cloud SQL for PostgreSQL のドキュメント](https://cloud.google.com/sql/docs/postgres?hl=ja)
 
+### [ガイド](https://cloud.google.com/sql/docs/postgres/introduction?hl=ja)
+
+#### [データベースの作成と管理](https://cloud.google.com/sql/docs/postgres/create-manage-databases?hl=ja)
+
+- 注: postgres データベースは、他のデータベースを作成する前に接続するデフォルトのデータベースです。別のデータベースを作成したら、そのデータベースに切り替えてテーブルを作成し、データを挿入します。アプリケーション データには postgres データベースを使用しないでください。
+
+#### [ユーザーを作成する](https://cloud.google.com/sql/docs/postgres/create-manage-users?hl=ja#creating)
+
+- Cloud SQL の認証方法を使用するインスタンス上に作成されたユーザーには、cloudsqlsuperuser ロールが自動的に付与されます。このロールに関連付けられている権限は、CREATEROLE、CREATEDB、LOGIN です。
+
+### [データベース接続を管理する](https://cloud.google.com/sql/docs/postgres/manage-connections?hl=ja)
+
+- 「Compute Engine から Cloud SQL for PostgreSQL に接続する」を参照。
