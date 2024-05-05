@@ -6,3 +6,5 @@
     - スキーマは、オブジェクトの分離と名前の間隔に関する ANSI 標準です。
     - 1 つのサーバー (PostgreSQL クラスター) 内で 1 つのデータベースのみを管理します。
 
+## [Cloud SQL for PostgreSQL のドキュメント](https://cloud.google.com/sql/docs/postgres?hl=ja)
+
