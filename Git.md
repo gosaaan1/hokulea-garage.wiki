@@ -1,3 +1,5 @@
+## [Gitチートシート](https://training.github.com/downloads/ja/github-git-cheat-sheet.pdf)
+
 ## [Git-Book](https://git-scm.com/book/ja/v2)
 
 ### エイリアス
