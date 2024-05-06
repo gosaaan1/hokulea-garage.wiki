@@ -1,5 +1,7 @@
 ## [日本語ドキュメント](https://www.postgresql.jp/document/15/html/)
 
+### [データベースの作成](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html)
+
 - 他のユーザのためにデータベースを作成し、そのユーザ自身が設定、管理できるように新しいデータベースの所有者にさせたい場合：
     - クエリ
     ```
