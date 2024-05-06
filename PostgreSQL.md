@@ -1,16 +1,21 @@
 ## [日本語ドキュメント](https://www.postgresql.jp/document/15/html/)
 
+### [CREATE USER](https://www.postgresql.jp/document/15/html/sql-createuser.html)
+
+新しいデータベースロールを定義する：
+
+```
+CREATE USER <user_name> WITH ENCRYPTED PASSWORD '<password>'
+```
+
 ### [データベースの作成](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html)
 
-- 他のユーザのためにデータベースを作成し、そのユーザ自身が設定、管理できるように新しいデータベースの所有者にさせたい場合：
-    - クエリ
-    ```
-    CREATE DATABASE dbname OWNER rolename;
-    ```
-    - シェル
-    ```
-    createdb -O rolename dbname
-    ```
+作成したユーザを所有者にしたデータベースを作成する場合：
+
+- クエリ
+```
+CREATE DATABASE <database_name> OWNER <user_name>
+```
 
 ## [アプリケーションのデータベーススキーマの推奨事項](https://wiki.postgresql.org/wiki/Database_Schema_Recommendations_for_an_Application#:~:text=The%20recommendation%20is%20to%20create%20a%20single%20database,it%20is%20recommended%20to%20remove%20the%20public%20schema.)
 
