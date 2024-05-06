@@ -28,7 +28,7 @@ CREATE DATABASE <database_name> OWNER <user_name>
 
 - PostgreSQLではログインができると各データベースのPublicスキーマは見えてしまう仕様になっているっぽい。（だからPublicスキーマを削除することを勧めている）
 - PostgreSQLではスキーマは「テーブルの整理のためのディレクトリのようなもの」と言っている。アプリケーション単位では「データベース」に分離する。
-- SQLAlchemyでスキーマを指定する方法はいくつかあるが、モデルに `__schema__` で指定する方法が最もシンプルかも。（指定しなければPublicスキーマを使用する）
+- SQLAlchemyでスキーマを指定する方法はいくつかあるが、[モデルで指定する方法](https://docs.sqlalchemy.org/en/20/orm/declarative_tables.html#explicit-schema-name-with-declarative-table)が最もシンプルかも。（指定しなければPublicスキーマを使用する）
 
 ## [Cloud SQL for PostgreSQL のドキュメント](https://cloud.google.com/sql/docs/postgres?hl=ja)
 
