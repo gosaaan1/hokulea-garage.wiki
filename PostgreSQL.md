@@ -2,7 +2,7 @@
 
 ### [CREATE USER](https://www.postgresql.jp/document/15/html/sql-createuser.html)
 
-新しいデータベースロールを定義する：
+新しいデータベースロール（ユーザ）を定義する：
 
 ```
 CREATE USER <user_name> WITH ENCRYPTED PASSWORD '<password>'
