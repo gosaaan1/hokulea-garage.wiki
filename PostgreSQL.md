@@ -10,7 +10,7 @@ CREATE USER <user_name> WITH ENCRYPTED PASSWORD '<password>'
 
 ### [データベースの作成](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html)
 
-作成したユーザを所有者にしたデータベースを作成する場合：
+作成したユーザを所有者にしたデータベースを作成する場合（これをしないと CREATE TABLE ができない）：
 
 - クエリ
 ```
