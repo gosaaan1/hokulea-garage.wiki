@@ -1,16 +1,14 @@
 ## [日本語ドキュメント](https://www.postgresql.jp/document/15/html/)
 
-### [CREATE USER](https://www.postgresql.jp/document/15/html/sql-createuser.html)
+## アプリケーションで使うデータベースの作成
 
-新しいデータベースロール（ユーザ）を定義する：
+- [CREATE USER](https://www.postgresql.jp/document/15/html/sql-createuser.html) 新しいデータベースロール（ユーザ）を定義する：
 
 ```
 CREATE USER <user_name> WITH ENCRYPTED PASSWORD '<password>'
 ```
 
-### [CREATE DATABASE](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html)
-
-作成したユーザを所有者にしたデータベースを作成する場合（これをしないと CREATE TABLE ができない）：
+- [CREATE DATABASE](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html) 作成したユーザを所有者にしたデータベースを作成する場合（これをしないと CREATE TABLE ができない）：
 
 ```
 CREATE DATABASE <database_name> OWNER <user_name>
