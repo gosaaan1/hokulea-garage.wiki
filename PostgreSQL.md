@@ -8,11 +8,10 @@
 CREATE USER <user_name> WITH ENCRYPTED PASSWORD '<password>'
 ```
 
-### [データベースの作成](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html)
+### [CREATE DATABASE](https://www.postgresql.jp/document/15/html/manage-ag-createdb.html)
 
 作成したユーザを所有者にしたデータベースを作成する場合（これをしないと CREATE TABLE ができない）：
 
-- クエリ
 ```
 CREATE DATABASE <database_name> OWNER <user_name>
 ```
@@ -27,7 +26,9 @@ CREATE DATABASE <database_name> OWNER <user_name>
 
 ### 補足
 
-- Cloud SQL (Google Cloud)のリファレンスでは特に「スキーマ」について触れられていない。アプリケーションごとに「データベース」を作るのが推奨されている使い方なのかもしれない。
+- PostgreSQLではログインができると各データベースのPublicスキーマは見えてしまう仕様になっているっぽい。（だからPublicスキーマを削除することを勧めている）
+- PostgreSQLではスキーマは「テーブルの整理のためのディレクトリのようなもの」と言っている。アプリケーション単位では「データベース」に分離する。
+- SQLAlchemyでスキーマを指定する方法はいくつかあるが、モデルに `__schema__` で指定する方法が最もシンプルかも。（指定しなければPublicスキーマを使用する）
 
 ## [Cloud SQL for PostgreSQL のドキュメント](https://cloud.google.com/sql/docs/postgres?hl=ja)
 
