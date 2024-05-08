@@ -9,3 +9,5 @@
 ## [RESTful APIについて](https://qiita.com/mayu_w1223/items/43508b86cbccc1564734)
 
 ## [Web API The Good Partsを読んだのでまとめる](https://qiita.com/ryosuk/items/36d5b5e0d1c03d099193)
+
+## [Web API: The Good Parts](https://www.oreilly.co.jp/books/9784873116860/)
