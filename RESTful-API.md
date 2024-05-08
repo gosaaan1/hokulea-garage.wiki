@@ -5,3 +5,5 @@
 ## [Web API（RESTful API）設計時の基礎的なポイント](https://qiita.com/daimyo404/items/e07ff96b0b94563e5214)
 
 ## [Web API: The Good Partsを読んだまとめ](https://qiita.com/mitsuya/items/e33d5ac202b41447cfec)
+
+## [RESTful APIについて](https://qiita.com/mayu_w1223/items/43508b86cbccc1564734)
