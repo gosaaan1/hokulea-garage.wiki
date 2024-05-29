@@ -58,6 +58,10 @@ mapper_registry.map_imperatively(User, user_table)
 ### [Working with Transactions and the DBAPI](https://docs.sqlalchemy.org/en/20/tutorial/dbapi_transactions.html)： トランザクションとDBAPIの操作
 -->
 
+### [ORM Query Guide](https://docs.sqlalchemy.org/en/20/orm/queryguide/index.html#orm-querying-guide)
+
+- ユースケース別なので、こちらの方がわかりやすい？
+
 ### [Working with Database Metadata](https://docs.sqlalchemy.org/en/20/tutorial/metadata.html)： データベース・メタデータの操作
 
 - SQLAlchemy式言語を使い始めるには、データベース全体を表す[オブジェクトを構築する](https://docs.sqlalchemy.org/en/20/tutorial/metadata.html#tutorial-orm-table-metadata)必要があります。
