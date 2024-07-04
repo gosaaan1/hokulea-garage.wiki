@@ -1,2 +1,3 @@
 - [AWS AI サービスについて知る](https://aws.amazon.com/jp/ai/services/)
+- [Amazon Q](https://aws.amazon.com/jp/q/)
 - [生成AI体験ワークショップ](https://catalog.workshops.aws/generative-ai-use-cases-jp/ja-JP)
