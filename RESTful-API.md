@@ -1,4 +1,8 @@
-もちろんです！以下は、RESTful API設計に関する基本的なポイントの補足説明です。
+## RESTful APIとは
+
+REST API（Representational State Transfer API）は、Webサービス間の通信を行うための設計スタイルです。
+
+## RESTful API設計に関する基本的なポイント
 
 1. **リソースの設計**: RESTful APIでは、リソース（データのエンティティ）を明確に定義し、それに対する操作をHTTPメソッド（GET, POST, PUT, DELETE）で表現します。例えば、ユーザー情報を扱う場合、`/users`エンドポイントを使用します。
 
