@@ -239,6 +239,112 @@ export default {
 - `YOUR_SECRET_KEY`、`YOUR_GOOGLE_CLIENT_ID`、`YOUR_GOOGLE_CLIENT_SECRET` は適切な値に置き換えてください。
 - クロスオリジンリクエストを処理するために、サーバー側で CORS の設定が必要になる場合があります。
 
+### 実装例 (Starlette OAuth)
+
+Starlette OAuth パッケージを使用すると、サーバー側の実装がより簡潔になります。以下に、Starlette OAuth を使用した FastAPI での実装例を示します。
+
+まず、必要なパッケージをインストールします：
+
+```bash
+pip install fastapi uvicorn starlette-oauth2 httpx
+```
+
+次に、FastAPI アプリケーションを作成します：
+
+```python
+from fastapi import FastAPI, Depends, HTTPException
+from fastapi.responses import RedirectResponse
+from starlette.middleware.sessions import SessionMiddleware
+from starlette_oauth2.client import OAuth2Client
+from starlette_oauth2.middleware import OAuth2Middleware
+from starlette.requests import Request
+
+app = FastAPI()
+
+# セッションミドルウェアの追加
+app.add_middleware(SessionMiddleware, secret_key="YOUR_SECRET_KEY")
+
+# Google OAuth2 クライアントの設定
+google_oauth = OAuth2Client(
+    client_id="YOUR_GOOGLE_CLIENT_ID",
+    client_secret="YOUR_GOOGLE_CLIENT_SECRET",
+    authorize_endpoint="https://accounts.google.com/o/oauth2/auth",
+    token_endpoint="https://oauth2.googleapis.com/token",
+    userinfo_endpoint="https://www.googleapis.com/oauth2/v2/userinfo",
+    scope=["openid", "email", "profile"],
+)
+
+# OAuth2ミドルウェアの追加
+app.add_middleware(
+    OAuth2Middleware,
+    clients={
+        "google": google_oauth
+    },
+    redirect_uri="http://localhost:8000/auth/callback"
+)
+
+@app.get("/")
+async def root():
+    return {"message": "Hello World"}
+
+@app.get("/login")
+async def login(request: Request):
+    return await google_oauth.authorize(request, "http://localhost:8000/auth/callback")
+
+@app.get("/auth/callback")
+async def auth_callback(request: Request):
+    token = await google_oauth.authorize_access_token(request)
+    user = await google_oauth.parse_id_token(request, token)
+    request.session["user"] = user
+    return RedirectResponse(url="/")
+
+@app.get("/user")
+async def get_user(request: Request):
+    user = request.session.get("user")
+    if not user:
+        raise HTTPException(status_code=401, detail="Not authenticated")
+    return user
+
+@app.get("/logout")
+async def logout(request: Request):
+    request.session.pop("user", None)
+    return {"message": "Logged out successfully"}
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8000)
+```
+
+この実装では、以下のことを行っています：
+
+1. `OAuth2Client` を使用して Google OAuth2 クライアントを設定します。
+
+2. `OAuth2Middleware` を使用して OAuth2 認証フローを処理します。
+
+3. `/login` エンドポイントで Google 認証を開始します。
+
+4. `/auth/callback` エンドポイントで認証コールバックを処理し、ユーザー情報をセッションに保存します。
+
+5. `/user` エンドポイントで現在のユーザー情報を返します。
+
+6. `/logout` エンドポイントでユーザーをログアウトします。
+
+Starlette OAuth を使用することで、以下の利点があります：
+
+- コードがより簡潔になります。
+- OAuth2 フローの複雑な部分が抽象化されます。
+- トークンの取得やユーザー情報の解析が自動的に行われます。
+- 複数の OAuth プロバイダーを簡単に追加できます。
+
+注意点：
+- `YOUR_SECRET_KEY`、`YOUR_GOOGLE_CLIENT_ID`、`YOUR_GOOGLE_CLIENT_SECRET` は適切な値に置き換えてください。
+- 実際の実装では、適切なエラーハンドリングとセキュリティ対策（HTTPS の使用、CSRF 対策など）を行ってください。
+- クロスオリジンリクエストを処理するために、CORS の設定が必要になる場合があります。
+
+クライアント側の実装は、前回の例とほぼ同じですが、ログインURLを `/login` に変更する必要があります。
+
+この方法を使用すると、OAuth2 認証フローの実装がより簡単になり、コードの保守性も向上します。
+
 ## クライアントサイドフロー / 暗黙的フロー（Implicit Flow）
 
 * シングルページアプリケーション（SPA）向け
