@@ -560,3 +560,4 @@ export default {
 - [FastAPI OAuth Client](https://developers.google.com/identity/openid-connect/openid-connect?hl=ja)
 - [Starlette OAuth Client](https://docs.authlib.org/en/latest/client/starlette.html#starlette-client)
 - [安全なウェブサイトの作り方 - 1.6 CSRF（クロスサイト・リクエスト・フォージェリ）](https://www.ipa.go.jp/security/vuln/websecurity/csrf.html)
+- [OpenID Connect ハイブリッドフロー](https://curity.io/resources/learn/oauth-hybrid-flow/)
