@@ -558,3 +558,4 @@ export default {
 
 - [OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect?hl=ja)
 - [FastAPI OAuth Client](https://developers.google.com/identity/openid-connect/openid-connect?hl=ja)
+- [Starlette OAuth Client](https://docs.authlib.org/en/latest/client/starlette.html#starlette-client)
